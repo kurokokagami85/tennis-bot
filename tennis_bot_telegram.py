@@ -13,9 +13,9 @@ ODDS_API_KEY = os.environ.get("ODDS_API_KEY", "")
 ADMIN_ID = os.environ.get("ADMIN_ID", "")
 
 # ============ Конфиг ============
-MIN_PROB = float(os.environ.get("MIN_PROB", "0.72"))     # порог уверенности модели
+MIN_PROB = float(os.environ.get("MIN_PROB", "0.65"))     # порог уверенности модели
 LOW_CREDITS = int(os.environ.get("LOW_CREDITS", "50"))   # порог предупреждения о квоте
-POLL_MINUTES = int(os.environ.get("POLL_MINUTES", "30")) # интервал опроса линии, мин
+POLL_MINUTES = int(os.environ.get("POLL_MINUTES", "10 * 60")) # интервал опроса линии, мин
 START_NOTICE = 15            # за сколько минут до старта публиковать сигнал
 MIN_ODDS = 1.30              # минимальный кэф для публикации
 MIN_BOOKS = 3                # минимум контор в консенсусе
